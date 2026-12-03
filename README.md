@@ -11,7 +11,7 @@ Entry for the make.fun bounty
 
 > **Build. Battle. Bank it. make.fun.**
 
-35 characters, one line. Three beats, one loop: build an entry, battle the
+33 characters, one line. Three beats, one loop: build an entry, battle the
 field, bank the prize — exactly what the make.fun arena is.
 
 ## How it works
